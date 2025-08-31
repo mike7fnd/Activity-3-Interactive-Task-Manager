@@ -1,0 +1,107 @@
+:root {
+  --red: #ef4444;
+  --yellow: #facc15;
+  --green: #22c55e;
+  --grey: #F2F2F7;
+  --bg: #F2F2F7;
+  --rounded: 20px;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  padding: 1rem;
+  color: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app-wrapper {
+  max-width: 600px;
+  margin: auto;
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.task-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.task-controls input,
+.task-controls button,
+.task-controls select {
+  padding: 0.75rem;
+  border: none;
+  font-size: 1rem;
+  border-radius: var(--rounded);
+  width: 100%;
+}
+
+.add-btn {
+  background-color: #9ca3af;
+  color: white;
+  font-weight: bold;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+}
+
+.search-bar {
+  padding: 0.75rem;
+  border-radius: var(--rounded);
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.column {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: var(--rounded);
+  padding: 1rem;
+  min-height: 200px;
+}
+
+.column h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.task {
+  background-color: var(--grey);
+  margin-bottom: 0.5rem;
+  padding: 0.75rem;
+  border-radius: var(--rounded);
+  cursor: pointer;
+}
+
+.task.low {
+  font-size: 0.9rem;
+}
+
+.task.medium {
+  font-size: 1rem;
+}
+
+.task.high {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
